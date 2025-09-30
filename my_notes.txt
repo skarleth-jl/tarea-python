@@ -1,0 +1,3 @@
+Nota 1: Hoy aprendí a manejar archivos en Python.
+Nota 2: Es importante cerrar los archivos después de usarlos.
+Nota 3: Python hace que trabajar con archivos sea sencillo.
